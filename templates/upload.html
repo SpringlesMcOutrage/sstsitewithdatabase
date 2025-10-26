@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завантаження MP3 файлів</title>
+</head>
+<body>
+    <h1>Завантажити MP3 файли</h1>
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="files" multiple accept=".mp3"><br><br>
+        <button type="submit">Завантажити</button>
+    </form>
+    <br>
+    <a href="{{ url_for('records') }}">Переглянути таблицю записів</a>
+</body>
+</html>
